@@ -1,0 +1,192 @@
+{
+  "question": "How did Akbar administer the Mughal provinces? Compare provincial government and taxation using museum, scholarly or primary sources.",
+  "mode": "deep",
+  "report": {
+    "claims": [
+      {
+        "heading": "Overview",
+        "text": "Akbar organized provincial rule as a centrally directed system of subas, with a broadly uniform administrative pattern intended to extend imperial government across the empire.",
+        "evidence": [
+          {
+            "source": 2,
+            "quote": "Undoubtedly Mughal administration under Akbar was highly centralized and"
+          },
+          {
+            "source": 2,
+            "quote": "established a uniform pattern of administration in the provinces."
+          }
+        ]
+      },
+      {
+        "heading": "Provincial scale and chronology",
+        "text": "The sources describe a changing number of provinces: one account says Akbar’s empire began with 12 subas and gained three Deccan provinces as it expanded; another reports 15 at his death. These figures can be read as different points in that expansion, rather than as a direct contradiction.",
+        "evidence": [
+          {
+            "source": 4,
+            "quote": "administrative reforms, the empire was initially divided into 12"
+          },
+          {
+            "source": 4,
+            "quote": "southward, three more Subas were added in the Deccan."
+          }
+        ]
+      },
+      {
+        "heading": "Other provincial functions",
+        "text": "Provincial administration also assigned financial affairs to a Diwan and military organization to a Bakshi; the cited account presents these as specialized responsibilities within a local structure modeled on central government.",
+        "evidence": [
+          {
+            "source": 3,
+            "quote": "governed by officials who replicated the central model at"
+          },
+          {
+            "source": 3,
+            "quote": "revenue collection. • Diwan – managed the financial affairs."
+          }
+        ]
+      },
+      {
+        "heading": "A qualification about divided authority",
+        "text": "The evidence does not support treating the later separation of provincial military and financial authority as fully established under Akbar: a historical account says fiscal and military powers were then vested in the Sipahsalar, while describing their separation between Subahdar and Diwan as a later Mughal development.",
+        "evidence": [
+          {
+            "source": 14,
+            "quote": "chiefly one of a fiscal character. Under Akbar, the"
+          },
+          {
+            "source": 14,
+            "quote": "segregation was made between the functions of the Subahdar,"
+          }
+        ]
+      },
+      {
+        "heading": "Provincial income beyond land revenue",
+        "text": "Provincial resources included land-revenue assignments granted to governors and officials as remuneration, as well as local taxes and cesses, transit dues and duties, and fines and presents. Thus provincial finances drew on more than land assessment alone.",
+        "evidence": [
+          {
+            "source": 5,
+            "quote": "works. The provincial sources of income were the assignments"
+          },
+          {
+            "source": 5,
+            "quote": "variety of local taxes and cesses, transit dues and"
+          }
+        ]
+      },
+      {
+        "heading": "Source and evidentiary limits",
+        "text": "Abu’l Fazl’s Ain-i-Akbari, a court account written between 1589 and 1596, is identified in the supplied material as a detailed record of Akbar’s administration. The snippets here do not reproduce its relevant provincial or revenue passages, so the specific administrative and tax details above rely chiefly on later summaries; their exact operation and variation between regions remain uncertain.",
+        "evidence": [
+          {
+            "source": 18,
+            "quote": "written by his court historian, Abu'l Fazl, in the"
+          },
+          {
+            "source": 18,
+            "quote": "Persian language between 1589 and 1596. It forms Volume"
+          }
+        ]
+      }
+    ],
+    "uncertainty": "The province totals are compatible when read as stages of territorial expansion, but the supplied snippets do not give dates for each addition. The sources also distinguish Akbar’s concentration of fiscal and military authority in the Sipahsalar from later separation of those functions; precise institutional changes over time are not fully documented here. The supplied evidence does not establish how consistently assessment rules or other taxes were applied across provinces. Some paragraphs or references were omitted to keep source quotations brief.",
+    "writing_exercise": ""
+  },
+  "sources": [
+    {
+      "url": "https://www.scribd.com/document/443999674/Mughal-Administration-docx",
+      "title": "Overview of Mughal Administration | PDF",
+      "retrieved_at": "2026-10-14T20:44:22.890154+00:00"
+    },
+    {
+      "url": "https://archive.org/download/LandRevenueAdministrationUnderTheMughals_201710/Dynamics%20of%20central%20administration%20under%20Akbar%20and%20Mughal%20s%20military%20system.pdf",
+      "title": "Dynamics of central administration under Akbar and ...",
+      "retrieved_at": "2026-10-14T20:44:22.890864+00:00"
+    },
+    {
+      "url": "https://www.ijfmr.com/papers/2025/6/60244.pdf",
+      "title": "The Administration of Akbar: Foundations of Mughal ...",
+      "retrieved_at": "2026-10-14T20:44:22.890948+00:00"
+    },
+    {
+      "url": "https://pubadmin.institute/administrative-system-at-state-and-district-levels/provincial-district-administration-mughal-india",
+      "title": "Provincial and District Administration in Mughal India • PubAdmin.Institute",
+      "retrieved_at": "2026-10-14T20:44:22.890966+00:00"
+    },
+    {
+      "url": "https://franpritchett.com/00islamlinks/ikram/part2_16.html",
+      "title": "part2_16",
+      "retrieved_at": "2026-10-14T20:44:22.891001+00:00"
+    },
+    {
+      "url": "https://www.ijcrt.org/papers/IJCRT2602575.pdf",
+      "title": "Administrative Policies Of Akbar",
+      "retrieved_at": "2026-10-14T20:44:22.891019+00:00"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mughal_Empire",
+      "title": "Mughal Empire - Wikipedia",
+      "retrieved_at": "2026-10-14T20:44:22.891038+00:00"
+    },
+    {
+      "url": "https://human.libretexts.org/Courses/Orange_Coast_College/Modern_World_History%3A_New_Perspectives_(OCC_Version)/02%3A_Global_Interactions_-_1450-1650/2.04%3A_Arrival_of_Europeans_in_the_Indian_Ocean",
+      "title": "2.4: The Mughal Empire - Humanities LibreTexts",
+      "retrieved_at": "2026-10-14T20:44:22.891091+00:00"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mir_bakhshi",
+      "title": "Bakhshi (Mughal Empire) - Wikipedia",
+      "retrieved_at": "2026-10-14T20:44:34.319139+00:00"
+    },
+    {
+      "url": "https://www.studocu.com/in/document/university-of-delhi/ba-hons-political-science/abul-fazl-and-his-work-ain-i-akbari-and-description-of-akbars-rule/23137617",
+      "title": "Ain-i-Akbari: Abul Fazl's Insight on Akbar's Administration & Rule - Studocu",
+      "retrieved_at": "2026-10-14T20:44:34.319173+00:00"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mir_Bakhshi",
+      "title": "Bakhshi (Mughal Empire) - Wikipedia",
+      "retrieved_at": "2026-10-14T20:44:34.319190+00:00"
+    },
+    {
+      "url": "https://banotes.org/india-c-1206-1707/mughal-provincial-administration-examination",
+      "title": "Mughal Provincial Administration: A Detailed Examination • BA Notes",
+      "retrieved_at": "2026-10-14T20:44:34.319203+00:00"
+    },
+    {
+      "url": "https://topperment.com/structure-of-government-under-akbar-central-and-provincial-administration-upsc-history",
+      "title": "Structure of Government under Akbar: Central and Provincial Administration | UPSC History - TOPPERMENT IAS",
+      "retrieved_at": "2026-10-14T20:44:34.319273+00:00"
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Page:Mughal_Land_Revenue_System.djvu/27",
+      "title": "Page:Mughal Land Revenue System.djvu/27 - Wikisource, the free online library",
+      "retrieved_at": "2026-10-14T20:44:34.319304+00:00"
+    },
+    {
+      "url": "https://www.academia.edu/7238530/Abul_Fazl_s_Ain_i_Akbari_Evaluation_on_the_basis_of_Akbar_s_Administration",
+      "title": "(DOC) Abul Fazl’s Ain-i-Akbari ; Evaluation on the basis of Akbar’s Administration.  | Academia",
+      "retrieved_at": "2026-10-14T20:44:34.319316+00:00"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dahsala_system",
+      "title": "Dahsala system - Wikipedia",
+      "retrieved_at": "2026-10-14T20:44:32.341705+00:00"
+    },
+    {
+      "url": "https://testbook.com/question-answer/during-the-mughal-period-the-ain-i-dahsala-system--68d719e60e82f5e8461f3937",
+      "title": "[Solved] During the Mughal period, the Ain-i-Dahsala system was intro",
+      "retrieved_at": "2026-10-14T20:44:32.341770+00:00"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ain-i-Akbari",
+      "title": "Ain-i-Akbari - Wikipedia",
+      "retrieved_at": "2026-10-14T20:44:32.341812+00:00"
+    }
+  ],
+  "search_queries": [
+    "How did Akbar administer the Mughal provinces? Compare provincial government and taxation using museum, scholarly or primary sources.",
+    "Akbar Ain-i-Akbari provincial administration subahdar diwan bakhshi checks and balances scholarly source",
+    "Akbar zabt dahsala land revenue assessment measurement rates Ain-i-Akbari scholarly source",
+    "Akbar number of subahs provinces 12 15 dates provincial expansion scholarly source"
+  ]
+}
