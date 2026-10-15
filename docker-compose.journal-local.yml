@@ -1,0 +1,14 @@
+# Use when another local app owns ports 3000 and 8000.
+# docker compose -f docker-compose.yml -f docker-compose.journal-local.yml --profile ai up -d
+services:
+  backend:
+    ports: !override
+      - "127.0.0.1:8002:8000"
+    environment:
+      FRONTEND_URL: http://localhost:3002
+      CORS_ORIGINS: '["http://localhost:3002","http://127.0.0.1:3002"]'
+  frontend:
+    environment:
+      BETTER_AUTH_URL: http://localhost:3002
+    ports: !override
+      - "127.0.0.1:3002:3000"
