@@ -1,0 +1,104 @@
+name: Notebook checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: postgresql+asyncpg://postgres:password@localhost:5433/mydatabase
+      TEST_DATABASE_URL: postgresql+asyncpg://postgres:password@localhost:5433/testdatabase
+      ACCESS_SECRET_KEY: ci-only-access-secret-with-at-least-32-characters
+      RESET_PASSWORD_SECRET_KEY: ci-only-reset-secret-with-at-least-32-characters
+      VERIFICATION_SECRET_KEY: ci-only-verification-secret-with-at-least-32-characters
+      CORS_ORIGINS: '["http://localhost:3000"]'
+      MAIL_FROM: test@example.com
+      MAIL_USERNAME: test
+      MAIL_PASSWORD: test
+      MAIL_SERVER: localhost
+      MAIL_PORT: '1025'
+      MAIL_STARTTLS: 'false'
+      MAIL_SSL_TLS: 'false'
+      USE_CREDENTIALS: 'false'
+      EMBEDDING_API_KEY: ''
+      TAVILY_API_KEY: ''
+      IMAGEKIT_PRIVATE_KEY: ''
+      OPENAPI_OUTPUT_FILE: ../nextjs-frontend/openapi.json
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: password
+          POSTGRES_DB: mydatabase
+        ports: ['5433:5432']
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s --health-timeout 5s --health-retries 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: '3.12'
+      - run: uv sync --frozen --dev
+        working-directory: fastapi_backend
+      - run: docker exec ${{ job.services.postgres.id }} createdb -U postgres testdatabase
+      - run: uv run alembic upgrade head
+        working-directory: fastapi_backend
+      - run: uv run ruff check app commands/worker.py commands/seed_demo.py
+        working-directory: fastapi_backend
+      - run: uv run pytest -q
+        working-directory: fastapi_backend
+      - run: uv run python -m commands.generate_openapi_schema
+        working-directory: fastapi_backend
+      - uses: actions/upload-artifact@v4
+        with:
+          name: openapi
+          path: nextjs-frontend/openapi.json
+  frontend:
+    runs-on: ubuntu-latest
+    needs: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.7.1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: openapi
+          path: nextjs-frontend
+      - run: cp .env.example .env.local
+        working-directory: nextjs-frontend
+      - run: pnpm install --frozen-lockfile
+        working-directory: nextjs-frontend
+      - run: pnpm generate-client
+        working-directory: nextjs-frontend
+      - run: pnpm lint && pnpm test --runInBand && pnpm build && pnpm exec tsc --noEmit
+        working-directory: nextjs-frontend
+      - name: Provider-free demo smoke check
+        working-directory: nextjs-frontend
+        run: |
+          pnpm start > /tmp/notebook-frontend.log 2>&1 &
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://localhost:3000/demo > /tmp/notebook-demo.html; then break; fi
+            sleep 2
+          done
+          grep -q 'Worldbuilding' /tmp/notebook-demo.html
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/init-local.py && docker compose up -d db db_test
+      - run: uv sync --frozen --dev
+        working-directory: fastapi_backend
+      - run: uv run alembic upgrade head && uv run python -m commands.seed_demo && uv run python -m commands.worker --once
+        working-directory: fastapi_backend
+      - name: Verify full backup restoration
+        shell: pwsh
+        run: ./scripts/backup-verify.ps1
