@@ -1,0 +1,470 @@
+[
+  {
+    "source": "caelan",
+    "target": "elara",
+    "kind": "siblings",
+    "changes": [
+      {
+        "day": 1,
+        "status": "Affection with an uncomfortable difference in privilege",
+        "note": "Elara challenges Caelan's complaint about inheriting responsibility.",
+        "quote": "You are being prepared to inherit a room I am allowed to catalogue"
+      },
+      {
+        "day": 2,
+        "status": "Elara mediates; Caelan listens",
+        "note": "She turns his badly phrased offer into a practical request.",
+        "quote": "Elara asked for a written estimate instead, and received one."
+      },
+      {
+        "day": 4,
+        "status": "Cautious cooperation over an unexplained clue",
+        "note": "They examine an older shield together; its meaning remains uncertain.",
+        "quote": "Beneath its varnish she found the trace of a different design: two open curves where our modern collar closes."
+      },
+      {
+        "day": 5,
+        "status": "Practical help with real risk",
+        "note": "Elara leaves a maintenance key; Caelan is uncertain what she expects.",
+        "quote": "This morning she left a maintenance key beside my transport invoice, with no note."
+      },
+      {
+        "day": 11,
+        "status": "Co-investigators with separate records",
+        "note": "Elara teaches an evidence-preserving method rather than a triumphant speech.",
+        "quote": "We made them slowly. She retained the dated legal extracts; I carried the sketch of the binding and the incomplete dragon entry."
+      },
+      {
+        "day": 18,
+        "status": "Accountability rather than comforting family mythology",
+        "note": "Elara insists the ancestor’s wrongdoing and later objection both remain visible.",
+        "quote": "She put the letter beside the notebook rather than over it."
+      },
+      {
+        "day": 24,
+        "status": "Practical solidarity without erasing betrayal",
+        "note": "She uses Alistair’s evidence without excusing his surrender of Caelan.",
+        "quote": "She said no. Then she asked whether refusing to use them would protect anyone."
+      },
+      {
+        "day": 30,
+        "status": "Independent authority, enduring trust",
+        "note": "Elara acts under her own mandate; Caelan cannot grant equality as a personal favour.",
+        "quote": "Elara accepted a mandate in her own name."
+      }
+    ]
+  },
+  {
+    "source": "caelan",
+    "target": "alistair",
+    "kind": "son and father",
+    "changes": [
+      {
+        "day": 1,
+        "status": "Outward obedience, private unease",
+        "note": "Alistair frames the ceremony as an inherited obligation.",
+        "quote": "Instead I promised to be ready."
+      },
+      {
+        "day": 4,
+        "status": "Growing doubt about family negotiations",
+        "note": "An alliance is discussed without evidence of Seraphine's consent.",
+        "quote": "Father said an alliance began between houses, not between children."
+      },
+      {
+        "day": 5,
+        "status": "Disagreement over a witnessed rescue",
+        "note": "Alistair removes Caelan and denies his interpretation; motives remain unknown.",
+        "quote": "I asked why it had protected me. He said I had misunderstood what happened."
+      },
+      {
+        "day": 7,
+        "status": "A limited oath replaces unquestioning obedience",
+        "note": "Alistair releases the lance despite Caelan omitting unconditional obedience.",
+        "quote": "I repeated what I had said."
+      },
+      {
+        "day": 16,
+        "status": "Open political disagreement",
+        "note": "Caelan challenges a policy Alistair endorses and demands independent scrutiny.",
+        "quote": "Father accused me of endangering every person who carried our name."
+      },
+      {
+        "day": 20,
+        "status": "Trust fractures after an admission",
+        "note": "Alistair knew dragons were held; Caelan withdraws permission to speak for him.",
+        "quote": "He no longer had permission to mistake that for speaking for me."
+      },
+      {
+        "day": 24,
+        "status": "Coerced surrender with unresolved divided loyalty",
+        "note": "The safe-conduct protects staff but not Caelan. Preserved records do not excuse it.",
+        "quote": "It was possible to be acknowledged and abandoned in the same breath."
+      },
+      {
+        "day": 28,
+        "status": "Public responsibility begins; forgiveness is not assumed",
+        "note": "Alistair refuses the emperor’s command and accepts responsibility before witnesses.",
+        "quote": "Alistair laid down his command baton."
+      },
+      {
+        "day": 30,
+        "status": "Accountability continues beyond the victory",
+        "note": "Alistair submits records and steps aside rather than receiving instant absolution.",
+        "quote": "Father submitted his accounts and stepped aside from the Ashbourne seat pending review."
+      }
+    ]
+  },
+  {
+    "source": "elara",
+    "target": "alistair",
+    "kind": "daughter and father",
+    "changes": [
+      {
+        "day": 1,
+        "status": "Competence acknowledged narrowly",
+        "note": "Elara does the work but is praised for presentation.",
+        "quote": "She had corrected three mistakes in Father's arrangements and received thanks for her excellent handwriting."
+      },
+      {
+        "day": 4,
+        "status": "Open tension over succession and access",
+        "note": "Elara challenges an envoy; Alistair later closes down the shield inquiry.",
+        "quote": "His anger came quickly enough to make Elara stop asking questions."
+      },
+      {
+        "day": 20,
+        "status": "Her evidence can no longer be dismissed",
+        "note": "Alistair reads the material Elara places before him without silencing her.",
+        "quote": "For once he did not tell her which room was appropriate for family business."
+      },
+      {
+        "day": 24,
+        "status": "Evidence used without erasing harm",
+        "note": "Elara preserves the distinction between helpful objections and the tribunal betrayal.",
+        "quote": "It contained earlier inspection objections and a duplicate transport authorization for injured dragons to receive care in the western sanctuary."
+      },
+      {
+        "day": 30,
+        "status": "Independent mandate and a pending reform process",
+        "note": "Elara acts publicly in her own name while her father’s accounts face review.",
+        "quote": "Elara accepted a mandate in her own name."
+      }
+    ]
+  },
+  {
+    "source": "caelan",
+    "target": "mira",
+    "kind": "noble and engineer",
+    "changes": [
+      {
+        "day": 2,
+        "status": "Emerging respect; trust not yet earned",
+        "note": "Caelan sees her safety standards but mishandles his offer.",
+        "quote": "Mira thought I meant to purchase her agreement."
+      },
+      {
+        "day": 6,
+        "status": "Respect expressed through a costly choice",
+        "note": "Caelan supports consent-based fitting instead of the imposed harness.",
+        "quote": "Then leave the restrictive fittings off"
+      },
+      {
+        "day": 12,
+        "status": "Technical trust and shared evidence",
+        "note": "Mira’s safety method governs the test; Caelan resists destruction of the fitting.",
+        "quote": "We labelled the fitting and kept it, rather than smashing the thing that frightened us."
+      },
+      {
+        "day": 17,
+        "status": "Trusted expertise overrides destructive anger",
+        "note": "Caelan accepts that striking the coupling could harm the captive.",
+        "quote": "A moment later I was grateful enough to find it difficult to speak."
+      },
+      {
+        "day": 23,
+        "status": "Friendship permits a difficult refusal",
+        "note": "Mira challenges an untested healing sacrifice instead of flattering Caelan’s intent.",
+        "quote": "I set the lance down."
+      },
+      {
+        "day": 26,
+        "status": "A collaborator rather than a symbolic leader",
+        "note": "Mira demands practical help, and Caelan accepts the limits of his title.",
+        "quote": "Mira handed me a list of supplies we did not have and asked which problem my title could actually solve."
+      },
+      {
+        "day": 29,
+        "status": "Mutual trust includes admitting failure",
+        "note": "Caelan warns that the bond cannot hold indefinitely; Mira completes the isolation.",
+        "quote": "Instead I told Mira we were failing."
+      }
+    ]
+  },
+  {
+    "source": "elara",
+    "target": "mira",
+    "kind": "practical negotiation",
+    "changes": [
+      {
+        "day": 2,
+        "status": "A useful first exchange",
+        "note": "Elara asks for an estimate without attempting to overrule technical judgment.",
+        "quote": "Elara asked for a written estimate instead, and received one."
+      },
+      {
+        "day": 26,
+        "status": "Evidence and engineering support the same public effort",
+        "note": "Both independent forms of work are preserved in packets for scrutiny.",
+        "quote": "Elara arranged the evidence in packets: dated charter copies, the altered feed drawing, the rescued worker's statement, the gate order and the court papers."
+      }
+    ]
+  },
+  {
+    "source": "caelan",
+    "target": "veyrath",
+    "kind": "human–dragon relationship",
+    "changes": [
+      {
+        "day": 3,
+        "status": "Suspicion — respectful first contact",
+        "note": "Veyrath chooses to lower its head after Caelan asks how to address it. No bond is confirmed.",
+        "quote": "Veyrath lowered its head until our eyes were level."
+      },
+      {
+        "day": 5,
+        "status": "Suspicion — first protective act",
+        "note": "A wing shields Caelan; he avoids assuming consent to touch. The Day 8 ceremony has not happened.",
+        "quote": "Protection was not an invitation to touch."
+      },
+      {
+        "day": 8,
+        "status": "Cooperation — a freely chosen Covenant",
+        "note": "Offering a real right to leave precedes the reciprocal presence.",
+        "quote": "You may leave"
+      },
+      {
+        "day": 9,
+        "status": "Cooperation — listening replaces commands",
+        "note": "Shared attention becomes possible without infallible memories or shared words.",
+        "quote": "Only the useful discovery that attention could travel both ways."
+      },
+      {
+        "day": 14,
+        "status": "Trust — another being’s grief is not an instrument",
+        "note": "Caelan waits rather than extracting useful history from Veyrath’s distress.",
+        "quote": "The memory did not belong to me simply because I could feel its edges."
+      },
+      {
+        "day": 22,
+        "status": "Shared risk — injury creates lasting obligations",
+        "note": "A serious wing wound changes travel and future plans.",
+        "quote": "Veyrath folded its injured wing against its body and would not let me pretend the wound was small."
+      },
+      {
+        "day": 23,
+        "status": "Mutual care — restraint instead of an untested sacrifice",
+        "note": "Care addresses what Veyrath actually needs rather than Caelan’s wish to perform heroism.",
+        "quote": "Only thirst, room to breathe, and an intense dislike of the support pressing under its scales."
+      },
+      {
+        "day": 25,
+        "status": "Trust — first shared words, freedom still central",
+        "note": "A few words support personal understanding without replacing historical evidence.",
+        "quote": "This time a few words crossed with the impression, rough and separate: stay, choose, return."
+      },
+      {
+        "day": 27,
+        "status": "Resonance — a costly shared awareness",
+        "note": "Separate minds cooperate with the engineers; even a single release exhausts them.",
+        "quote": "For a moment we held the same awareness without either mind swallowing the other."
+      },
+      {
+        "day": 29,
+        "status": "Complete Harmony — repeated consent, lasting costs",
+        "note": "Together does not erase separate wills; engineering and a willingness to stop remain necessary.",
+        "quote": "We held there, choosing again with every breath."
+      },
+      {
+        "day": 30,
+        "status": "Equal partners through recovery",
+        "note": "Veyrath stays voluntarily while its injury and Caelan’s tremor persist.",
+        "quote": "Tonight there is water to carry, a meeting to attend tomorrow, and a dragon who stays because it chooses to."
+      }
+    ]
+  },
+  {
+    "source": "seraphine",
+    "target": "aurel",
+    "kind": "public rider–dragon partnership",
+    "changes": [
+      {
+        "day": 4,
+        "status": "Known from public trial notices",
+        "note": "Caelan knows their names, but has witnessed no interaction between them.",
+        "quote": "I know her only from the trial notices. Her dragon is called Aurel."
+      },
+      {
+        "day": 15,
+        "status": "Mutual precision witnessed directly",
+        "note": "Caelan observes controlled Gale work and a deliberate rescue.",
+        "quote": "Aurel laid a crosswind beneath us."
+      },
+      {
+        "day": 22,
+        "status": "A partnership sustaining the evacuation",
+        "note": "Aurel covers remaining wagons while Seraphine directs an emergency landing.",
+        "quote": "Above us Aurel circled once, then went back to cover the final wagons."
+      },
+      {
+        "day": 29,
+        "status": "Steady support under network threat",
+        "note": "Aurel stabilises the gantry while Seraphine restrains the emperor.",
+        "quote": "Aurel braced the gantry while Mira opened the lance frame's manual bypass."
+      }
+    ]
+  },
+  {
+    "source": "caelan",
+    "target": "seraphine",
+    "kind": "rivals and chosen allies",
+    "changes": [
+      {
+        "day": 10,
+        "status": "First meeting — challenge without assumed intimacy",
+        "note": "The alliance proposal is not an engagement; Seraphine challenges performative dissent.",
+        "quote": "Asking is an economical substitute for refusing"
+      },
+      {
+        "day": 15,
+        "status": "Rescue earns respect and tentative attraction",
+        "note": "Her action matters before any romantic interpretation.",
+        "quote": "she had abandoned a perfect demonstration to bring a beginner home alive."
+      },
+      {
+        "day": 19,
+        "status": "An evidence-sharing alliance",
+        "note": "Seraphine entrusts the family with a statement that could endanger Ravenscar.",
+        "quote": "Seraphine gave Elara permission to hold her copy of the statement."
+      },
+      {
+        "day": 25,
+        "status": "Shared responsibility includes a right to refuse",
+        "note": "She applies consent to human allies as well as dragons.",
+        "quote": "Seraphine asked whether I would accept the same right of refusal from our human allies."
+      },
+      {
+        "day": 30,
+        "status": "A chosen possibility, not a compulsory romance",
+        "note": "A future walk leaves the relationship open without rushing its development.",
+        "quote": "She suggested we begin with a walk when the physician allowed it."
+      }
+    ]
+  },
+  {
+    "source": "seraphine",
+    "target": "mira",
+    "kind": "cooperation across class",
+    "changes": [
+      {
+        "day": 15,
+        "status": "Respect for expertise without noble mediation",
+        "note": "Seraphine gives Mira practical evidence without going through Caelan.",
+        "quote": "Seraphine gave her the judge's duplicate report without asking my permission first."
+      },
+      {
+        "day": 23,
+        "status": "Shared care strengthens practical trust",
+        "note": "They work together while the injured recover.",
+        "quote": "She sat beside Mira and took over cutting clean cloth without being asked."
+      },
+      {
+        "day": 26,
+        "status": "Engineering cooperation supports the alliance",
+        "note": "Ravenscar expertise joins a wider coalition under agreed safeguards.",
+        "quote": "Seraphine brought engineers from Ravenscar."
+      }
+    ]
+  },
+  {
+    "source": "veyrath",
+    "target": "aurel",
+    "kind": "dragon peers",
+    "changes": [
+      {
+        "day": 19,
+        "status": "Mutual respect through coordinated rescue",
+        "note": "The dragons negotiate movement rather than acting as interchangeable weapons.",
+        "quote": "Veyrath held the heavier load; Aurel found the clean air beside the gate."
+      },
+      {
+        "day": 22,
+        "status": "Shared defence, lasting consequences",
+        "note": "Fire and Gale are coordinated carefully before Veyrath is wounded.",
+        "quote": "Fire and gale worked together because both dragons adjusted their strength."
+      },
+      {
+        "day": 30,
+        "status": "Recovery respects invitation and autonomy",
+        "note": "Aurel waits rather than assuming access to a vulnerable partner.",
+        "quote": "Aurel visited the recovery roost and waited at its entrance until invited closer."
+      }
+    ]
+  },
+  {
+    "source": "alistair",
+    "target": "octavian",
+    "kind": "house loyalty and imperial authority",
+    "changes": [
+      {
+        "day": 16,
+        "status": "Public loyalty to compulsory registration",
+        "note": "Alistair prioritises what he calls preservation.",
+        "quote": "Father spoke for the proposal, using the same word he used about our family: preservation."
+      },
+      {
+        "day": 24,
+        "status": "Compliance harms his own family",
+        "note": "Alistair delivers Caelan under a safe-conduct with no promise of release.",
+        "quote": "He had signed as the house responsible for delivering me."
+      },
+      {
+        "day": 28,
+        "status": "Loyalty breaks in public",
+        "note": "Alistair rejects an order to secure Caelan and accepts testimony against his own conduct.",
+        "quote": "Alistair laid down his command baton."
+      }
+    ]
+  },
+  {
+    "source": "caelan",
+    "target": "octavian",
+    "kind": "subject and ruler",
+    "changes": [
+      {
+        "day": 8,
+        "status": "Imperial scrutiny and suppression",
+        "note": "The emperor conceals the voluntary Covenant’s public flare.",
+        "quote": "He ordered the nave cleared and described the flare as a fault in the ceremonial apparatus."
+      },
+      {
+        "day": 16,
+        "status": "Independent scrutiny is refused",
+        "note": "Caelan asks a concrete question about the right to refuse.",
+        "quote": "I asked whether a dragon could refuse the seal without being classified as a threat."
+      },
+      {
+        "day": 28,
+        "status": "Ideological confrontation with authenticated evidence",
+        "note": "Caelan acknowledges safety duties while rejecting extraction without consent.",
+        "quote": "Refusal of domination was not refusal of responsibility."
+      },
+      {
+        "day": 29,
+        "status": "Capture and public justice instead of execution",
+        "note": "He preserves the defeated ruler for a hearing with records and witnesses.",
+        "quote": "Octavian was alive and disarmed."
+      }
+    ]
+  }
+]

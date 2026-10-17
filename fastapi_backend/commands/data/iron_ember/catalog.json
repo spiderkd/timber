@@ -1,0 +1,414 @@
+{
+  "sources": {
+    "gothic": {
+      "title": "Stained glass: the Gothic Revival and beyond",
+      "author": "Victoria and Albert Museum",
+      "url": "https://www.vam.ac.uk/articles/stained-glass-gothic-revival-and-beyond/",
+      "summary": "Victorian designers revived medieval forms and stained-glass techniques while debating the effects of industrial production."
+    },
+    "heraldry": {
+      "title": "A beginner's guide to heraldry",
+      "author": "English Heritage",
+      "url": "https://www.english-heritage.org.uk/guide-to-heraldry",
+      "summary": "Arms helped identify armoured individuals; heraldic colours, shapes and creatures form a precise visual vocabulary."
+    },
+    "rail": {
+      "title": "When did the first underground railway open?",
+      "author": "London Transport Museum",
+      "url": "https://library.ltmuseum.co.uk/Portal/Default/en-GB/RecordView/Index/108",
+      "summary": "London's Metropolitan Railway opened in January 1863 between Paddington and Farringdon, largely using cut-and-cover construction."
+    },
+    "bestiary": {
+      "title": "The Anatomy of a Dragon",
+      "author": "British Library — Medieval manuscripts series",
+      "url": "https://www.bl.uk/stories/blogs/posts/the-anatomy-of-a-dragon",
+      "summary": "Medieval manuscripts show varied dragon bodies and meanings, including threatening, decorative, astronomical and heraldic uses."
+    },
+    "welsh": {
+      "title": "The tale of the Welsh dragon",
+      "author": "Cadw — Welsh Government historic environment service",
+      "url": "https://cadw.gov.wales/learn/fun-activities/stories-myths-legends/tale-welsh-dragon",
+      "summary": "Cadw retells the red-and-white dragon legend and explains its connection with Welsh identity and resilience."
+    }
+  },
+  "research": [
+    {
+      "key": "gothic",
+      "title": "Why medieval glass belongs beside steam pipes",
+      "sources": [
+        "gothic"
+      ],
+      "finding": "The V&A describes a nineteenth-century revival of medieval design and stained-glass techniques. Old-looking decoration could therefore coexist with industrial change in Victorian Britain.",
+      "application": "The pipe crossing a founder's painted face in Day 1 makes that tension visible in Ashbourne Keep. Its placement and symbolism are inventions, not a documented historical building.",
+      "uncertainty": "This is one British design movement, not a summary of every European culture. The dragon aristocracy and the empire's chronology are fictional.",
+      "days": [
+        1,
+        4,
+        8,
+        18,
+        30
+      ]
+    },
+    {
+      "key": "rail",
+      "title": "Transport infrastructure beneath the steampunk spectacle",
+      "sources": [
+        "rail",
+        "gothic"
+      ],
+      "finding": "The London Transport Museum dates the first Metropolitan Railway service to 1863 and describes its route and cut-and-cover construction. Underground transport has a specific industrial history.",
+      "application": "Day 2 places labour, maintenance stairs and a railway below the elevated chariot route. The stacked dragon roads are invented; they are not claimed as Victorian engineering.",
+      "uncertainty": "The cited museum Q&A does not establish the fictional city's labour laws or machinery specifications. No claim about steam-engine performance is derived from it.",
+      "days": [
+        2,
+        13,
+        21,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "key": "heraldry",
+      "title": "House banners as readable identity",
+      "sources": [
+        "heraldry"
+      ],
+      "finding": "English Heritage explains how distinctive arms identified armoured people and describes heraldic colours and charges. Heraldry has conventions rather than arbitrary universal meanings.",
+      "application": "Day 4 treats banner direction, colour and visibility as political and practical matters. The invented Ashbourne collar motif becomes a clue without being a real historical emblem.",
+      "uncertainty": "Arms historically identify particular bearers; the fictional houses simplify this for storytelling. Ashbourne succession restrictions are invented and do not stand for all medieval or Victorian inheritance customs.",
+      "days": [
+        1,
+        4,
+        16,
+        21,
+        30
+      ]
+    },
+    {
+      "key": "bestiary",
+      "title": "Dragons beyond one monster template",
+      "sources": [
+        "bestiary"
+      ],
+      "finding": "The British Library shows that manuscript dragons varied in anatomy and interpretation. Some bestiaries moralised them as dangerous, while other contexts were decorative, astronomical or heraldic.",
+      "application": "Day 3 contrasts the clerk's inventory language with the handler's named greeting. Veyrath's intelligence and right to refuse are the story's deliberate imaginative choices.",
+      "uncertainty": "A manuscript image cannot establish real dragon biology. Voluntary Covenants, shared impressions and dragon-chariots are original fantasy rules, not medieval historical beliefs attributed to everyone.",
+      "days": [
+        3,
+        5,
+        9,
+        14,
+        25,
+        29
+      ]
+    },
+    {
+      "key": "welsh",
+      "title": "A dragon under a fortress: Welsh legend and political identity",
+      "sources": [
+        "welsh",
+        "bestiary"
+      ],
+      "finding": "Cadw presents a legend of buried red and white dragons and its association with Welsh identity. This supplies a particular cultural example of dragons carrying political meaning.",
+      "application": "A hidden creature beneath the Keep can prompt questions about whose account becomes official history. Iron & Ember uses an original black dragon and plot rather than assigning Welsh identity to a villain or faction.",
+      "uncertainty": "The tale is legend, not evidence that dragons existed. Wales has its own language and traditions; this example is not interchangeable with all European folklore. The sealed-roost story is fictional.",
+      "days": [
+        1,
+        5,
+        14,
+        25,
+        30
+      ]
+    }
+  ],
+  "questions": [
+    "How does Caelan begin questioning inherited authority?",
+    "Where do practical expertise and noble privilege conflict?",
+    "What evidence suggests Veyrath can choose rather than obey?",
+    "How does Elara help Caelan investigate without knowing the whole truth?",
+    "How do injuries and broken equipment affect the choices characters can make?",
+    "Why does Caelan reject a dangerous sacrifice while Veyrath is recovering?",
+    "How do records and witnesses distinguish evidence from shared memories?",
+    "What changes when Caelan chooses shared responsibility over an absolute throne?"
+  ],
+  "references": [
+    {
+      "key": "caelan",
+      "title": "Lord Caelan Ashbourne",
+      "type": "character",
+      "body": "Age 23. First-person narrator and Ashbourne heir. Across thirty days, he moves from inherited obedience to responsibility shared with workers, engineers, other houses and dragons. He bonds with Veyrath on Day 8; resonance is costly and preserves separate wills. His right forearm is stitched after the Day 20 attack; his left hand develops a continuing tremor on Day 29. He refuses an absolute throne, compulsory bonds and the execution of a captive emperor. These notes summarize the complete arc and contain spoilers.",
+      "related": [
+        "elara",
+        "alistair",
+        "veyrath",
+        "mira",
+        "ashbourne"
+      ]
+    },
+    {
+      "key": "elara",
+      "title": "Lady Elara Ashbourne",
+      "type": "character",
+      "body": "Age 27. Caelan's elder sister, researcher and political strategist. She builds the evidence through permits, dated copies, rubbings, witness testimony and authenticated orders. She distinguishes records from subjective Covenant memories. Excluded by Ashbourne's original succession custom, she accepts a public mandate in her own name on Day 30; the house must decide reform through wider participation. She neither forgives Alistair automatically nor discards his useful evidence. Complete-arc profile: spoilers through Day 30.",
+      "related": [
+        "caelan",
+        "alistair",
+        "ashbourne"
+      ]
+    },
+    {
+      "key": "veyrath",
+      "title": "Veyrath",
+      "type": "character",
+      "body": "Ancient black dragon with gold eyes and an old harness abrasion. Chooses Caelan during the Day 8 ceremony. Contact develops from uncertain impressions to shared awareness and a few words. Trust never creates ownership or infallible knowledge. Its left wing root is wounded at Blackwater Bridge on Day 22; later travel uses supported rail and a maintenance balloon. By Day 30 it still needs months of care. It participates freely in the costly release of compulsory bonds and remains an independent partner.",
+      "related": [
+        "caelan",
+        "keep",
+        "covenant"
+      ]
+    },
+    {
+      "key": "alistair",
+      "title": "Duke Alistair Ashbourne",
+      "type": "character",
+      "body": "Age 56. Head of House Ashbourne. His belief that obedience protects the family leads him to support compulsory registration, authorize restraint experiments and deliver Caelan to a tribunal. He preserves objections and medical transport papers that help others without excusing his conduct. On Day 28 he refuses Octavian's command and accepts responsibility publicly. He supplies accounts and steps aside pending review. Reconciliation remains conditional; his son does not grant private absolution for public harm.",
+      "related": [
+        "caelan",
+        "elara",
+        "ashbourne",
+        "octavian"
+      ]
+    },
+    {
+      "key": "mira",
+      "title": "Mira Thorne",
+      "type": "character",
+      "body": "Age 31. Common-born engineer. Begins by refusing to certify a cracked axle and later builds Caelan's consent-based carriage. Her load tests, evidence labels, repairs and manual bypasses repeatedly keep the group's plans practical. She challenges destructive anger and an untested vitality transfer, coordinates workers, and helps isolate the final restraint network with distributed teams. Friendship and authority grow from demonstrated judgment. The final rescue depends on engineering and collective action as well as the Covenant.",
+      "related": [
+        "caelan",
+        "elara",
+        "cinderfall",
+        "chariot"
+      ]
+    },
+    {
+      "key": "seraphine",
+      "title": "Lady Seraphine Ravenscar",
+      "type": "character",
+      "body": "Age 24. Ravenscar heir and Aurel's rider. First meets Caelan on Day 10. An early argument about privilege develops into respect after the novice-trial rescue, an evidence-sharing alliance, and a carefully chosen partnership in the rebellion. She protects witnesses, offers independent political judgment and restrains Octavian during the network crisis. Attraction remains gradual: on Day 30 she proposes a walk when Caelan is well enough, not an obligatory confession or marriage.",
+      "related": [
+        "aurel",
+        "houses"
+      ]
+    },
+    {
+      "key": "aurel",
+      "title": "Aurel",
+      "type": "character",
+      "body": "Seraphine's silver dragon, skilled in controlled Gale movement. Demonstrates the course and helps a novice team land on Day 15. Cooperates with Veyrath during the Grand Trials rescue and the Blackwater evacuation, covers the palace approach, and braces the gantry during the final isolation. Its wind has practical limits and requires coordination. The recovery-roost visit on Day 30 waits for Veyrath's invitation rather than assuming access.",
+      "related": [
+        "seraphine",
+        "covenant"
+      ]
+    },
+    {
+      "key": "octavian",
+      "title": "Emperor Octavian IV",
+      "type": "character",
+      "body": "Age 61. Emperor of the Ashen Crown. Uses registration, secrecy and compulsory extraction to enforce control, citing casualties from an earlier age of rider conflict. A publicly authenticated signed order on Day 28 establishes personal authorization beyond the earlier circumstantial seals. His activation of the central network threatens the dragons linked to it. Captured alive on Day 29, he remains in guarded custody for a public hearing. Replacing him alone would not remove the machinery or laws that enabled the harm.",
+      "related": [
+        "houses",
+        "cinderfall"
+      ]
+    },
+    {
+      "key": "keep",
+      "title": "Ashbourne Keep",
+      "type": "location",
+      "body": "Ashbourne's ancestral residence combines stone roosts, heraldic stained glass, crypt records and later steam pipes. The eastern gallery covers Veyrath's guarded lower roost. Its transport records explain the dragon's early inspection journey; its crypt preserves an ancestor's involvement and objections. The household becomes a bargaining tool in Alistair's tribunal agreement. The estate's governance and finances remain subject to reform and review after the uprising.",
+      "related": [
+        "ashbourne",
+        "veyrath",
+        "chariot"
+      ]
+    },
+    {
+      "key": "cinderfall",
+      "title": "Cinderfall",
+      "type": "location",
+      "body": "Capital of the fictional Ashen Crown, built around a clock tower, elevated chariot approaches, workshops and rail infrastructure. The official spectacle depends on labour below it. Trials, proclamations, evacuation routes and public testimony change how Caelan sees the city. Its final square hosts a provisional representative charter rather than an absolute coronation. Food, housing, compensation and independent oversight remain necessary work. The city is an original steampunk invention, not a reconstruction of London.",
+      "related": [
+        "veins",
+        "stables",
+        "mira",
+        "houses"
+      ]
+    },
+    {
+      "key": "stables",
+      "title": "Imperial Dragon Stables",
+      "type": "location",
+      "body": "The imperial inspection yard introduces named dragon greetings and load-distributing traces. Stablemaster Ors contrasts practical care with a clerk's numbering and commands. Veyrath is transported here on Day 3, then returned to the Keep. The courtesy of acknowledging a dragon alongside its rider later becomes a political principle rather than decorative etiquette.",
+      "related": [
+        "veyrath",
+        "cinderfall",
+        "covenant"
+      ]
+    },
+    {
+      "key": "veins",
+      "title": "The Iron Veins",
+      "type": "location",
+      "body": "Cinderfall's underground railway and maintenance network. Serial-numbered shipments expose a connection to the receiving works. Workers provide routes, copies, warnings, shelter and material support. The network later hosts an alliance that debates its aims, guarantees food and circulates evidence. Safe escape requires local knowledge; Caelan's Covenant supplies no magical tunnel map. Heavy rail also transports injured dragons whose wings cannot carry them.",
+      "related": [
+        "cinderfall",
+        "mira"
+      ]
+    },
+    {
+      "key": "ashbourne",
+      "title": "House Ashbourne",
+      "type": "faction",
+      "body": "Old noble house whose modern gold-dragon collar motif covers an earlier open-seal design. Crypt records implicate an ancestor in early machinery and preserve a later objection. Alistair's compromises and Caelan's independent choices divide its loyalties. Elara's exclusion is a specific invented house custom. At the end, Alistair steps aside pending review, and broader house participation will consider succession reform. Neither pedigree nor an eventual good decision erases responsibility.",
+      "related": [
+        "caelan",
+        "elara",
+        "alistair",
+        "keep",
+        "houses"
+      ]
+    },
+    {
+      "key": "houses",
+      "title": "The Twelve Houses of the Crown",
+      "type": "faction",
+      "body": "The imperial noble order represented by twelve banners, including Ashbourne, Ravenscar, Goldmere and Blackthorn. Heraldry signals identity and political obligation; alliance negotiations do not establish engagement or consent. Houses divide during emergency rule. The provisional settlement includes selected house delegates alongside workers, engineers, handlers and willing dragon representation, with mandates to be confirmed. Noble membership no longer guarantees exclusive authority.",
+      "related": [
+        "ashbourne",
+        "seraphine",
+        "octavian"
+      ]
+    },
+    {
+      "key": "covenant",
+      "title": "The Draconic Covenant",
+      "type": "magic_system",
+      "body": "Five modes form the established doctrine: Ember, courage and fire; Iron, loyalty and endurance; Gale, freedom and wind; Veil, wisdom and uncertain memory; Void, sacrifice and potentially lasting vitality or pain transfer. A genuine bond is voluntary. Emotional escalation can make power dangerous; impressions are not objective history. Caelan and Veyrath develop costly Resonance, sharing awareness without losing separate wills. They refuse an untested Void shortcut. Consent and engineering safeguards both matter to the final network release.",
+      "related": [
+        "veyrath",
+        "caelan",
+        "lance"
+      ]
+    },
+    {
+      "key": "chariot",
+      "title": "Dragon-Chariot Mechanics",
+      "type": "note",
+      "body": "Mira's articulated carriage uses a balanced cradle, road wheels, guide arms, pressure controls and independent releases. The drag sail offers a limited emergency descent, not guaranteed safe flight. A cut guide is preserved and replaced before the Grand Trials; another arm is bent there and repaired before evacuation. A wheel breaks at Blackwater. Later transport relies on supported rail and a maintenance balloon instead of silently restoring damaged equipment or Veyrath's wing.",
+      "related": [
+        "mira",
+        "stables",
+        "cinderfall"
+      ]
+    },
+    {
+      "key": "lance",
+      "title": "The Ember Lance",
+      "type": "note",
+      "body": "Ashbourne ceremonial weapon transferred to Caelan on Day 7 under a contested oath. Traditional star-iron channels respond near Veyrath and later help steady a shared-energy coupling. The tribunal impounds it on Day 24; an authenticated clerk returns it under court release on Day 26. Mira uses a fixed mount while Caelan's arm remains restricted. A rune cracks during the final release; by Day 30 it is labelled evidence rather than a magically restored parade weapon.",
+      "related": [
+        "ashbourne",
+        "covenant",
+        "caelan"
+      ]
+    },
+    {
+      "key": "ors",
+      "title": "Stablemaster Ors",
+      "type": "character",
+      "body": "Experienced dragon handler who teaches named greetings and careful attention to consent. Helps shelter the unbonded rescued dragon, organize evacuations, treat Veyrath and supervise supported transport. His practical work continues through the palace assault and recovery. He does not assign a rider to a rescued creature merely because it is vulnerable.",
+      "related": [
+        "stables",
+        "veyrath",
+        "quarry",
+        "covenant"
+      ]
+    },
+    {
+      "key": "tomas",
+      "title": "Tomas Reed",
+      "type": "character",
+      "body": "Worker rescued from the receiving works on Day 17 who agrees to give testimony under his own name. His safety, consent and statement require protection; he is not an anonymous prop for a noble revelation. His testimony appears in the circulated evidence packets and the Day 30 provisional proceedings.",
+      "related": [
+        "mira",
+        "restraint",
+        "quarry",
+        "veins"
+      ]
+    },
+    {
+      "key": "aeries",
+      "title": "The Hollow Aeries",
+      "type": "location",
+      "body": "Mountain sanctuary reached by the western goods route. Shared human-dragon carvings, open seals and a storehouse charter provide material evidence of reciprocal Covenant arrangements. Elara records rubbings, dates and repairs; Veyrath supplies personal grief and partial impressions rather than infallible history. The sanctuary below receives the injured dragon by supported rail before the Day 25 medical review.",
+      "related": [
+        "veyrath",
+        "elara",
+        "covenant",
+        "lance"
+      ]
+    },
+    {
+      "key": "bridge",
+      "title": "Blackwater Bridge",
+      "type": "location",
+      "body": "Evacuation crossing attacked by imperial airships on Day 22. Veyrath and Aurel coordinate protection while Mira disrupts guidance from an old platform. Witnesses cross with real losses. Veyrath receives a serious wing-root wound and the carriage breaks a wheel on the muddy bank. Later scenes preserve these consequences.",
+      "related": [
+        "veyrath",
+        "aurel",
+        "mira",
+        "quarry",
+        "chariot"
+      ]
+    },
+    {
+      "key": "palace",
+      "title": "Imperial Palace and Command Hall",
+      "type": "location",
+      "body": "Site of the Day 10 masquerade, the registration council, and the final confrontation. The command hall opens onto a reinforced dragon roost, making a supported approach possible without healing Veyrath. Its consoles connect the compulsory network; records, staff and multiple relief teams matter to disabling it safely. The ruler is captured for public hearing rather than executed in secret.",
+      "related": [
+        "octavian",
+        "houses",
+        "restraint",
+        "cinderfall"
+      ]
+    },
+    {
+      "key": "quarry",
+      "title": "Quarry Shelter and Recovery Roost",
+      "type": "location",
+      "body": "Unused quarry refuge managed by Ors for the unbonded rescued dragon and protected witnesses. Becomes an evacuation point and a place of care after Blackwater. Its address is kept out of official forms while inspections threaten it. Patients move by authorized heavy rail where necessary. Recovery remains patient work rather than instant magical restoration.",
+      "related": [
+        "ors",
+        "tomas",
+        "veyrath",
+        "bridge"
+      ]
+    },
+    {
+      "key": "restraint",
+      "title": "Imperial Restraint Network",
+      "type": "note",
+      "body": "One-way extraction fittings draw dragon energy into imperial weapons and transport control. A small fitting raises suspicion on Day 12; the laboratory on Day 17 establishes its functioning. Historical records reveal the alteration of reciprocal channels. The final release requires authenticated evidence, manual bypasses, empty ballast banks, distributed engineering teams and voluntary Resonance. Destroying a loaded housing without unloading it risks the captive. The provisional charter forbids compulsory bonding and orders independently supervised dismantling.",
+      "related": [
+        "mira",
+        "octavian",
+        "veyrath",
+        "lance",
+        "covenant",
+        "palace"
+      ]
+    }
+  ]
+}
