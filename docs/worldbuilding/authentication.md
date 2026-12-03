@@ -4,7 +4,7 @@ The app uses Better Auth with opaque PostgreSQL-backed sessions. Email/password,
 
 ## Configure local auth
 
-Add settings from `nextjs-frontend/.env.auth.example` to `.env.local`. The general bootstrap does not add them automatically. For the documented Docker override:
+Configure Better Auth in `nextjs-frontend/.env.local` using `nextjs-frontend/.env.example` as a template. For the documented Docker override:
 
 | Setting | Local purpose/value |
 | --- | --- |

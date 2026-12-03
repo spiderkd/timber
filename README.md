@@ -67,7 +67,7 @@ Suggested semantic questions replay precomputed OpenAI/`pgvector` searches with 
 python scripts/init-local.py
 ```
 
-This creates `fastapi_backend/.env` and `nextjs-frontend/.env.local` if missing while preserving existing files. **Before starting the frontend**, copy the server-only Better Auth settings from [`nextjs-frontend/.env.auth.example`](nextjs-frontend/.env.auth.example) into `nextjs-frontend/.env.local` and generate a random secret (at least 32 characters):
+This creates `fastapi_backend/.env` and `nextjs-frontend/.env.local` from their `.env.example` templates if missing (preserving existing files and generating random secrets automatically). If you edit them manually, set your Neon URLs and secrets (at least 32 characters):
 
 ```powershell
 python -c "import secrets; print(secrets.token_urlsafe(48))"

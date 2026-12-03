@@ -11,7 +11,7 @@ function dc { docker compose -f docker-compose.yml -f docker-compose.journal-loc
 
 The helper exists only in this shell session. On Docker Desktop for Windows, use `docker --context desktop-linux compose` inside it if your engine is on that context. Compose must support the override file's `!override` syntax.
 
-The bootstrap creates missing environment files and preserves existing ones. It generates independent legacy backend secrets, **but does not add Better Auth configuration**. Add these server-only settings to `nextjs-frontend/.env.local` using `nextjs-frontend/.env.auth.example` as a reference:
+The bootstrap creates missing environment files from `.env.example` and preserves existing ones while generating random secrets. For Docker Compose, adjust these settings in `nextjs-frontend/.env.local` as needed:
 
 ```dotenv
 BETTER_AUTH_URL=http://localhost:3002

@@ -4,7 +4,7 @@ Use the commands in [local operation](worldbuilding/self-hosting.md) for a compl
 
 1. Start a Docker engine with Compose v2 supporting the override file's `!override` tag.
 2. From the repository root, run `python scripts/init-local.py`. It creates missing environment files and preserves existing credentials.
-3. Add the server-only Better Auth settings from `nextjs-frontend/.env.auth.example` to `.env.local`. Generate a private secret and match `BETTER_AUTH_URL` to the chosen app URL. Set local Mailhog values for verification and recovery email.
+3. Update `nextjs-frontend/.env.local` (copied from `nextjs-frontend/.env.example`) with your database URLs, `BETTER_AUTH_SECRET`, matching `BETTER_AUTH_URL`, and Resend or Mailhog settings for verification and recovery email.
 4. Build/start the databases and Mailhog, apply Alembic migrations, then start backend and frontend. The frontend startup migrates Better Auth tables after notebook tables exist.
 5. Open http://localhost:3002/demo or http://localhost:3002/demo/iron-ember without an account. Register a separate private account for persistent writing.
 6. Configure optional providers only when needed. Start the `ai` worker profile for queued analysis and research.

@@ -6,7 +6,7 @@ Use the `dc` helper from [local operation](worldbuilding/self-hosting.md) and in
 
 ## Frontend reports missing auth settings
 
-The bootstrap preserves existing files and does not create Better Auth settings. Add the server-only fields from `.env.auth.example`, generate a stable secret, match the app URL and restart frontend. Notebook migrations must exist before `scripts/auth-migrate.ts` runs. See [authentication](worldbuilding/authentication.md).
+The bootstrap preserves existing files. If Better Auth settings are missing in `.env.local`, copy them from `nextjs-frontend/.env.example`, generate a stable secret, match the app URL and restart the frontend. Notebook migrations must exist before `scripts/auth-migrate.ts` runs. See [authentication](worldbuilding/authentication.md).
 
 ## Email does not arrive
 
