@@ -1,6 +1,5 @@
 import asyncio
 import os
-from urllib.parse import urlparse
 
 from logging.config import fileConfig
 
@@ -9,6 +8,7 @@ from sqlalchemy.engine import Connection
 from sqlalchemy.ext.asyncio import async_engine_from_config
 
 from alembic import context
+from app.db_url import build_asyncpg_engine_config
 from app.models import Base
 from dotenv import load_dotenv
 
@@ -40,19 +40,13 @@ def include_object(obj, name, type_, reflected, compare_to):
 # ... etc.
 
 # Retrieve the database URL from the environment
-# set it during execution
-database_url = os.getenv("DATABASE_URL")
+# Prefer an unpooled direct connection string for DDL migrations (e.g. Neon)
+database_url = os.getenv("DIRECT_DATABASE_URL") or os.getenv("DATABASE_URL")
 
 if not database_url:
     raise ValueError("DATABASE_URL environment variable is not set!")
 
-parsed_db_url = urlparse(database_url)
-
-async_db_connection_url = (
-    f"postgresql+asyncpg://{parsed_db_url.username}:{parsed_db_url.password}@"
-    f"{parsed_db_url.hostname}{':' + str(parsed_db_url.port) if parsed_db_url.port else ''}"
-    f"{parsed_db_url.path}"
-)
+async_db_connection_url, db_connect_args = build_asyncpg_engine_config(database_url)
 
 config.set_main_option("sqlalchemy.url", async_db_connection_url)
 
@@ -99,6 +93,7 @@ async def run_async_migrations() -> None:
         config.get_section(config.config_ini_section, {}),
         prefix="sqlalchemy.",
         poolclass=pool.NullPool,
+        connect_args=db_connect_args,
     )
 
     async with connectable.connect() as connection:

@@ -6,12 +6,19 @@ import { verify as verifyArgon2 } from "@node-rs/argon2";
 import { Pool } from "pg";
 import { sendAuthEmail } from "./auth-email";
 
-const connectionString = process.env.AUTH_DATABASE_URL;
+const connectionString = process.env.AUTH_DATABASE_URL || process.env.DATABASE_URL;
 if (!connectionString || !process.env.BETTER_AUTH_SECRET || !process.env.BETTER_AUTH_URL) {
-  throw new Error("Set AUTH_DATABASE_URL, BETTER_AUTH_SECRET, and BETTER_AUTH_URL before starting authentication.");
+  throw new Error("Set AUTH_DATABASE_URL (or DATABASE_URL), BETTER_AUTH_SECRET, and BETTER_AUTH_URL before starting authentication.");
 }
 const globalAuth = globalThis as typeof globalThis & { journalAuthPool?: Pool };
-export const authPool = globalAuth.journalAuthPool ?? new Pool({ connectionString, max: 10 });
+export const authPool =
+  globalAuth.journalAuthPool ??
+  new Pool({
+    connectionString,
+    max: 10,
+    connectionTimeoutMillis: 10000,
+    idleTimeoutMillis: 30000,
+  });
 if (process.env.NODE_ENV !== "production") globalAuth.journalAuthPool = authPool;
 export const googleConfigured = Boolean(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
 

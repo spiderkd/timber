@@ -156,3 +156,5 @@ cython_debug/
 # Local database backups contain private writing
 /backups/
 /fastapi_backend/private-data/
+.neon
+node_modules/

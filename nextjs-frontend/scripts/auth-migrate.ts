@@ -1,5 +1,9 @@
 import { existsSync } from "node:fs";
 if (existsSync(".env.local")) process.loadEnvFile(".env.local");
+else if (existsSync(".env")) process.loadEnvFile(".env");
+if (process.env.DIRECT_DATABASE_URL) {
+  process.env.AUTH_DATABASE_URL = process.env.DIRECT_DATABASE_URL;
+}
 
 async function main() {
   const { auth, authPool } = await import("../lib/auth");
