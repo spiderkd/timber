@@ -6,8 +6,22 @@ import { verify as verifyArgon2 } from "@node-rs/argon2";
 import { Pool } from "pg";
 import { sendAuthEmail } from "./auth-email";
 
-const connectionString = process.env.AUTH_DATABASE_URL || process.env.DATABASE_URL;
-if (!connectionString || !process.env.BETTER_AUTH_SECRET || !process.env.BETTER_AUTH_URL) {
+const isBuildPhase = process.env.NEXT_PHASE === "phase-production-build";
+const connectionString =
+  process.env.AUTH_DATABASE_URL ||
+  process.env.DATABASE_URL ||
+  (isBuildPhase ? "postgresql://build:build@localhost:5432/build" : "");
+const authSecret =
+  process.env.BETTER_AUTH_SECRET ||
+  process.env.AUTH_SECRET ||
+  (isBuildPhase ? "build-phase-placeholder-secret-not-used-at-runtime" : "");
+const authBaseURL =
+  process.env.BETTER_AUTH_URL ||
+  process.env.APP_URL ||
+  process.env.SITE_URL ||
+  (isBuildPhase ? "http://localhost:3000" : "");
+
+if (!connectionString || !authSecret || !authBaseURL) {
   throw new Error("Set AUTH_DATABASE_URL (or DATABASE_URL), BETTER_AUTH_SECRET, and BETTER_AUTH_URL before starting authentication.");
 }
 const globalAuth = globalThis as typeof globalThis & { journalAuthPool?: Pool };
@@ -24,10 +38,10 @@ export const googleConfigured = Boolean(process.env.GOOGLE_CLIENT_ID && process.
 
 export const auth = betterAuth({
   appName: "Hearth & Timber",
-  baseURL: process.env.BETTER_AUTH_URL,
-  secret: process.env.BETTER_AUTH_SECRET,
+  baseURL: authBaseURL,
+  secret: authSecret,
   database: authPool,
-  trustedOrigins: [process.env.BETTER_AUTH_URL],
+  trustedOrigins: [authBaseURL],
   advanced: { database: { generateId: () => crypto.randomUUID() } },
   user: { modelName: "auth_user", changeEmail: { enabled: true } },
   session: { modelName: "auth_session", expiresIn: 60 * 60 * 24 * 7, updateAge: 60 * 60 * 24, cookieCache: { enabled: false } },

@@ -5,7 +5,9 @@ export const dynamic = "force-dynamic";
 export async function POST(request: Request, { params }: { params: Promise<{ entryId: string }> }) {
   // Cookie-authenticated mutations require same-origin requests.
   const origin = request.headers.get("origin");
-  const expectedOrigin = new URL(process.env.BETTER_AUTH_URL || request.url).origin;
+  const expectedOrigin = new URL(
+    process.env.BETTER_AUTH_URL || process.env.APP_URL || process.env.SITE_URL || request.url
+  ).origin;
   if (!origin || origin !== expectedOrigin) return Response.json({ detail: "Invalid request origin." }, { status: 403 });
   const token = await backendSessionToken();
   if (!token) return Response.json({ detail: "Sign in to upload an image." }, { status: 401 });
